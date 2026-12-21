@@ -34,7 +34,7 @@
       <p><em>A hands-on course that makes containers click for high-school students.</em></p>
       <p>Ten levels you run, break and fix, from the first container to a CI pipeline that scans images with Trivy. A badge for every level and a Minecraft server as the bonus round. Course in Italian.</p>
       <p>
-        <code>Docker</code> <code>Compose</code> <code>PostgreSQL</code> <code>Trivy</code> <code>GitHub Actions</code>
+        <code>Docker</code> <code>Compose</code> <code>PostgreSQL</code> <code>Trivy</code> <code>GitHub&nbsp;Actions</code>
       </p>
       <p><a href="https://github.com/Omar76901/Docker-Introduction">Start the course →</a></p>
     </td>
