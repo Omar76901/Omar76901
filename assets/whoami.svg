@@ -1,0 +1,43 @@
+<svg width="100%" viewBox="0 0 900 276" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>whoami</title>
+  <desc>role: backend developer at Sorint.lab. stack: Go, Java/Micronaut, Python. runs on: Kubernetes, Docker, Linux. cares about: identity, observability, security. building: allMeteo. off duty: neutron stars, flight decks, vinyl.</desc>
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 15px }
+      .p { fill: #6cc8ff } .k { fill: #6f757b } .v { fill: #ecedee } .c { fill: #6f757b; font-style: italic }
+
+      .l { animation: type .5s steps(40, end) both }
+      .l0 { animation-delay: .2s } .l1 { animation-delay: .8s } .l2 { animation-delay: 1.2s }
+      .l3 { animation-delay: 1.6s } .l4 { animation-delay: 2.0s } .l5 { animation-delay: 2.4s }
+      .l6 { animation-delay: 2.8s } .l7 { animation: show 0s 3.3s both }
+      .caret { animation: show 0s 3.3s both, blink 1s steps(1) 3.3s infinite }
+
+      @keyframes type  { from { clip-path: inset(0 100% 0 0) } to { clip-path: inset(0 0 0 0) } }
+      @keyframes show  { from { opacity: 0 } to { opacity: 1 } }
+      @keyframes blink { 50% { opacity: 0 } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+    </style>
+  </defs>
+
+  <rect width="900" height="276" rx="12" fill="#0b0e13"/>
+  <rect x=".5" y=".5" width="899" height="275" rx="12" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+
+  <!-- title bar -->
+  <circle cx="24" cy="20" r="5" fill="#6cc8ff"/>
+  <circle cx="42" cy="20" r="5" fill="#ffffff" fill-opacity=".14"/>
+  <circle cx="60" cy="20" r="5" fill="#ffffff" fill-opacity=".14"/>
+  <text x="876" y="24" text-anchor="end" class="mono" font-size="12" fill="#6f757b" style="font-size:12px">~/omar — zsh</text>
+  <line x1="0" y1="40" x2="900" y2="40" stroke="#ffffff" stroke-opacity=".07"/>
+
+  <g class="mono">
+    <text x="24" y="72"  class="l l0"><tspan class="p">❯</tspan> <tspan class="v">whoami</tspan></text>
+    <text x="24" y="98"  class="l l1"><tspan class="k">role</tspan><tspan x="150" class="v">backend developer @ Sorint.lab</tspan></text>
+    <text x="24" y="122" class="l l2"><tspan class="k">stack</tspan><tspan x="150" class="v">Go · Java/Micronaut · Python</tspan></text>
+    <text x="24" y="146" class="l l3"><tspan class="k">runs on</tspan><tspan x="150" class="v">Kubernetes · Docker · Linux</tspan></text>
+    <text x="24" y="170" class="l l4"><tspan class="k">cares</tspan><tspan x="150" class="v">identity · observability · security</tspan></text>
+    <text x="24" y="194" class="l l5"><tspan class="k">building</tspan><tspan x="150" class="v">allMeteo</tspan><tspan class="c" dx="18">// 12 weather models, 1 honest forecast</tspan></text>
+    <text x="24" y="218" class="l l6"><tspan class="k">off-duty</tspan><tspan x="150" class="v">neutron stars, flight decks, vinyl</tspan></text>
+    <text x="24" y="250" class="l7"><tspan class="p">❯</tspan></text>
+  </g>
+  <rect class="caret" x="42" y="237" width="9" height="17" rx="1" fill="#6cc8ff"/>
+</svg>

@@ -1,0 +1,88 @@
+<svg width="100%" viewBox="0 0 770 722" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Docker, from zero to hero: course levels</title>
+  <desc>Levels 00 to 10: theory and setup, hello container, Ubuntu and bash, web server, databases, networking, multi-stage builds, secrets and env, docker init, security scan, GitHub Actions. Bonus: Minecraft server.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace }
+      .r { animation: in .5s ease-out both }
+      @keyframes in { from { opacity: 0; transform: translateX(-8px) } to { opacity: 1; transform: none } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+    </style>
+    <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#6cc8ff" stop-opacity=".25"/><stop offset="1" stop-color="#6cc8ff"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#6cc8ff" stop-opacity=".18"/><stop offset="1" stop-color="#6cc8ff" stop-opacity="0"/></radialGradient>
+  </defs>
+
+  <rect width="770" height="722" rx="12" fill="#0b0e13"/>
+  <ellipse cx="640" cy="40" rx="320" ry="200" fill="url(#glow)"/>
+  <rect x=".5" y=".5" width="769" height="721" rx="12" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+
+  <text x="56" y="70" class="mono" font-size="16" fill="#6cc8ff" letter-spacing="1.5">DOCKER-INTRODUCTION</text>
+  <text x="56" y="110" class="sans" font-size="38" font-weight="700" fill="#ecedee" letter-spacing="-.8">From zero to hero</text>
+  <line x1="56" y1="138" x2="714" y2="138" stroke="#ffffff" stroke-opacity=".08"/>
+
+    <g class="r" style="animation-delay:0.15s">
+      <text x="56" y="176" class="mono" font-size="17" fill="#6f757b">00</text>
+      <text x="110" y="176" class="sans" font-size="21" fill="#c4c7ca">Theory &amp; setup</text>
+      <rect x="700" y="167" width="14" height="6" rx="3" fill="url(#bar)"/>
+    </g>
+    <g class="r" style="animation-delay:0.23s">
+      <text x="56" y="216" class="mono" font-size="17" fill="#6f757b">01</text>
+      <text x="110" y="216" class="sans" font-size="21" fill="#c4c7ca">Hello, container</text>
+      <rect x="687" y="207" width="27" height="6" rx="3" fill="url(#bar)"/>
+    </g>
+    <g class="r" style="animation-delay:0.31s">
+      <text x="56" y="256" class="mono" font-size="17" fill="#6f757b">02</text>
+      <text x="110" y="256" class="sans" font-size="21" fill="#c4c7ca">Ubuntu &amp; bash</text>
+      <rect x="674" y="247" width="40" height="6" rx="3" fill="url(#bar)"/>
+    </g>
+    <g class="r" style="animation-delay:0.39s">
+      <text x="56" y="296" class="mono" font-size="17" fill="#6f757b">03</text>
+      <text x="110" y="296" class="sans" font-size="21" fill="#c4c7ca">Web server</text>
+      <rect x="661" y="287" width="53" height="6" rx="3" fill="url(#bar)"/>
+    </g>
+    <g class="r" style="animation-delay:0.47s">
+      <text x="56" y="336" class="mono" font-size="17" fill="#6f757b">04</text>
+      <text x="110" y="336" class="sans" font-size="21" fill="#c4c7ca">Databases</text>
+      <rect x="648" y="327" width="66" height="6" rx="3" fill="url(#bar)"/>
+    </g>
+    <g class="r" style="animation-delay:0.55s">
+      <text x="56" y="376" class="mono" font-size="17" fill="#6f757b">05</text>
+      <text x="110" y="376" class="sans" font-size="21" fill="#c4c7ca">Networking</text>
+      <rect x="635" y="367" width="79" height="6" rx="3" fill="url(#bar)"/>
+    </g>
+    <g class="r" style="animation-delay:0.63s">
+      <text x="56" y="416" class="mono" font-size="17" fill="#6f757b">06</text>
+      <text x="110" y="416" class="sans" font-size="21" fill="#c4c7ca">Multi-stage builds</text>
+      <rect x="622" y="407" width="92" height="6" rx="3" fill="url(#bar)"/>
+    </g>
+    <g class="r" style="animation-delay:0.71s">
+      <text x="56" y="456" class="mono" font-size="17" fill="#6f757b">07</text>
+      <text x="110" y="456" class="sans" font-size="21" fill="#c4c7ca">Secrets &amp; env</text>
+      <rect x="609" y="447" width="105" height="6" rx="3" fill="url(#bar)"/>
+    </g>
+    <g class="r" style="animation-delay:0.79s">
+      <text x="56" y="496" class="mono" font-size="17" fill="#6f757b">08</text>
+      <text x="110" y="496" class="sans" font-size="21" fill="#c4c7ca">docker init</text>
+      <rect x="596" y="487" width="118" height="6" rx="3" fill="url(#bar)"/>
+    </g>
+    <g class="r" style="animation-delay:0.87s">
+      <text x="56" y="536" class="mono" font-size="17" fill="#6f757b">09</text>
+      <text x="110" y="536" class="sans" font-size="21" fill="#c4c7ca">Security scan</text>
+      <rect x="583" y="527" width="131" height="6" rx="3" fill="url(#bar)"/>
+    </g>
+    <g class="r" style="animation-delay:0.95s">
+      <text x="56" y="576" class="mono" font-size="17" fill="#6f757b">10</text>
+      <text x="110" y="576" class="sans" font-size="21" fill="#c4c7ca">GitHub Actions</text>
+      <rect x="570" y="567" width="144" height="6" rx="3" fill="url(#bar)"/>
+    </g>
+
+  <line x1="56" y1="608" x2="714" y2="608" stroke="#ffffff" stroke-opacity=".15" stroke-dasharray="4 5"/>
+  <g class="r" style="animation-delay:1.1s">
+    <text x="56" y="638" class="mono" font-size="16" fill="#6cc8ff">★</text>
+    <text x="110" y="638" class="sans" font-size="21" fill="#6cc8ff">Bonus: Minecraft server</text>
+    <text x="714" y="638" text-anchor="end" class="mono" font-size="15" fill="#6f757b">compose + .env</text>
+  </g>
+
+  <text x="56" y="690" class="mono" font-size="16" fill="#9a9fa5">12 badges · Trivy-scanned in CI · course in Italian</text>
+</svg>
