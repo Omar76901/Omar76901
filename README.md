@@ -1,50 +1,66 @@
+<img src="./assets/banner.svg" width="100%" alt="Omar Nespoli, backend developer. I build backend systems that are honest about how they fail.">
 
-# ┌─[ OMAR ]─┐ 
+<p align="center">
+  <a href="https://omar76901.github.io"><b>Portfolio</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://omar76901.github.io/all-meteo/"><b>allMeteo</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Omar76901/Docker-Introduction"><b>Docker course</b></a>
+</p>
 
-## 👋 About me 
+<img src="./assets/whoami.svg" width="100%" alt="whoami: backend developer at Sorint.lab. Stack: Go, Java/Micronaut, Python on Kubernetes, Docker and Linux. Cares about identity, observability and security. Building allMeteo. Off duty: neutron stars, flight decks, vinyl.">
 
-![banner](./assets/banner.svg)
+## Featured
 
-![about](./assets/about.svg)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://omar76901.github.io/all-meteo/">
+        <img src="./assets/allmeteo.jpg" width="100%" alt="allMeteo dashboard in dark theme: current conditions, next 24 hours and a 48-hour temperature chart with the model divergence band">
+      </a>
+      <h3><a href="https://github.com/Omar76901/all-meteo">allMeteo</a></h3>
+      <p><em>One forecast you can trust, built from many.</em></p>
+      <p>Asks up to 12 weather models at once, merges them with a weighted median and shows how much they disagree, instead of hiding it. Installable PWA, works offline, no ads, no accounts, no API keys.</p>
+      <p>
+        <code>React</code> <code>TypeScript</code> <code>Vite</code> <code>PWA</code> <code>Vitest</code>
+      </p>
+      <p><a href="https://omar76901.github.io/all-meteo/">Open the live app →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Omar76901/Docker-Introduction">
+        <img src="./assets/docker-course.svg" width="100%" alt="Docker course levels from 00 to 10, plus a Minecraft server bonus level">
+      </a>
+      <h3><a href="https://github.com/Omar76901/Docker-Introduction">Docker, from zero to hero</a></h3>
+      <p><em>A hands-on course that makes containers click for high-school students.</em></p>
+      <p>Ten levels you run, break and fix, from the first container to a CI pipeline that scans images with Trivy. A badge for every level and a Minecraft server as the bonus round. Course in Italian.</p>
+      <p>
+        <code>Docker</code> <code>Compose</code> <code>PostgreSQL</code> <code>Trivy</code> <code>GitHub&nbsp;Actions</code>
+      </p>
+      <p><a href="https://github.com/Omar76901/Docker-Introduction">Start the course →</a></p>
+    </td>
+  </tr>
+</table>
+
+## Stack
+
+![Go](https://img.shields.io/badge/Go-0b0e13?style=for-the-badge&logo=go&logoColor=6cc8ff)
+![Java](https://img.shields.io/badge/Java-0b0e13?style=for-the-badge&logo=openjdk&logoColor=6cc8ff)
+![Micronaut](https://img.shields.io/badge/Micronaut-0b0e13?style=for-the-badge&logo=micronaut&logoColor=6cc8ff)
+![Python](https://img.shields.io/badge/Python-0b0e13?style=for-the-badge&logo=python&logoColor=6cc8ff)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0b0e13?style=for-the-badge&logo=kubernetes&logoColor=6cc8ff)
+![Docker](https://img.shields.io/badge/Docker-0b0e13?style=for-the-badge&logo=docker&logoColor=6cc8ff)
+![Linux](https://img.shields.io/badge/Linux-0b0e13?style=for-the-badge&logo=linux&logoColor=6cc8ff)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b0e13?style=for-the-badge&logo=postgresql&logoColor=6cc8ff)
+![Keycloak](https://img.shields.io/badge/Keycloak-0b0e13?style=for-the-badge&logo=keycloak&logoColor=6cc8ff)
+![MinIO](https://img.shields.io/badge/MinIO-0b0e13?style=for-the-badge&logo=minio&logoColor=6cc8ff)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0b0e13?style=for-the-badge&logo=githubactions&logoColor=6cc8ff)
+
+## How I work
+
+- **Failure modes first.** Timeouts, retries, expiring tokens, the upstream that answers `200 OK` with garbage: I design for those before the happy path.
+- **Observable by default.** Structured logs with real stack traces, metrics, and a request ID that follows the call end to end.
+- **Security that actually ships.** Least privilege, pinned dependencies, scanning in CI. Close the gap, then the next one.
 
 ---
 
-## 🛠 tech stack
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![Micronaut](https://img.shields.io/badge/Micronaut-1A1A1A?style=for-the-badge&logo=micronaut&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## 📊 github stats
-
-![Streak](https://streak-stats.demolab.com?user=Omar76901&theme=tokyonight&hide_border=true&cache_seconds=86400)
-
----
-
-## 🐍 contributions
-
-![Snake](https://raw.githubusercontent.com/Omar76901/Omar76901/output/github-contribution-grid-snake-dark.svg)
-
----
-
-## 🌌 vibes
-
-> *Keep it minimal. Keep it dark. Keep it honest.*
->
-> *Keep coding, keep exploring — from the microcosm of code to the macrocosm of the universe.*
-> 
-> *Coding my way through life, one line at a time.*
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=Omar76901&color=00ADD8&style=flat-square&label=profile+views)
+<sub>From neutron stars to microservices, I just like understanding how things work. Off duty: astrophysics, commercial aviation, photography, vinyl and coffee, 3D printing.</sub>
