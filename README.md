@@ -16,7 +16,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://omar76901.github.io/all-meteo/">
-        <img src="./assets/allmeteo.jpg" width="100%" alt="allMeteo dashboard in dark theme: current conditions, next 24 hours and a 48-hour temperature chart with the model divergence band">
+        <img src="./assets/allmeteo.jpg" width="100%" alt="allMeteo in dark theme: rainy night landscape with the current conditions, how much the models agree, and a 48-hour chart with the range between sources">
       </a>
       <h3><a href="https://github.com/Omar76901/all-meteo">allMeteo</a></h3>
       <p><em>One forecast you can trust, built from many.</em></p>
